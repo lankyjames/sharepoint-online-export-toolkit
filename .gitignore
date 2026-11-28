@@ -1,0 +1,22 @@
+# Local configuration (only the example is tracked)
+config/*.psd1
+!config/export.example.psd1
+
+# Certificates and keys
+*.pfx
+*.cer
+*.pem
+*.key
+
+# Export output and logs
+*.partial
+*.csv
+!examples/*.csv
+*.log
+
+# Test and editor artifacts
+testResults.xml
+coverage.xml
+.vscode/
+.idea/
+*.swp
